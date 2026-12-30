@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Career Recommendation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI Career Recommendation System</h1>
+    <p>Find IT careers that match your skills and interests</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Student Profile</h2>
+
+      <div class="row">
+        <label class="field">Name
+          <input type="text" id="name" placeholder="Enter your name">
+        </label>
+        <label class="field">Education
+          <select id="education">
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+            <option>B.Sc</option>
+            <option>M.Sc</option>
+            <option>Diploma</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+
+      <h3>Technical Skills</h3>
+      <div id="skills" class="chips"></div>
+
+      <h3>Interests</h3>
+      <div id="interests" class="chips"></div>
+
+      <button type="button" id="go">Recommend Careers</button>
+    </section>
+
+    <h2 id="heading" aria-live="polite"></h2>
+    <div id="results"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
